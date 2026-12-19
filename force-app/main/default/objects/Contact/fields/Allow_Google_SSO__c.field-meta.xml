@@ -1,0 +1,4 @@
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Allow_Google_SSO__c</fullName><defaultValue>false</defaultValue>
+<label>Allow Google SSO</label><type>Checkbox</type>
+</CustomField>

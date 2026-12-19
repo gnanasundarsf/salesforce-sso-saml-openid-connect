@@ -1,0 +1,5 @@
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Protect_Google_SSO_Email</fullName><active>true</active>
+<errorConditionFormula>AND(ISCHANGED(Email), PRIORVALUE(Allow_Google_SSO__c), Allow_Google_SSO__c)</errorConditionFormula>
+<errorMessage>Remove Google SSO approval before changing the email, then verify the new address before approving again.</errorMessage>
+</ValidationRule>

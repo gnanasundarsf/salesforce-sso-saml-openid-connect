@@ -1,0 +1,6 @@
+.sf/
+.sfdx/
+.env
+*.log
+*.pem
+*.key
